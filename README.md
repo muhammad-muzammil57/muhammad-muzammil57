@@ -1,10 +1,10 @@
 <h2 align="center">Hi, I'm Muhammad Muzammil  <img src="https://user-images.githubusercontent.com/39955420/147578264-bae0526c-028a-49d2-8af8-d08bb4edbd2a.gif" height="30" width="30"></h2>
  
 [![Twitter Follow](https://img.shields.io/twitter/follow/MuzammilCoder__?style=social)](https://twitter.com/MuzammilCoder)
-[![Tiktok Follow](https://img.shields.io/tiktok/follow/muzammilcoder__?style=social)](https://tiktok.com/muzammilcoder)
+[![Tiktok Follow](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/muzammilcoder)
 
 <h2 align="center"><img src="https://user-images.githubusercontent.com/39955420/147578199-56632b69-b3e8-4d9f-97e2-f046a1c2cba0.gif"></h2>
-# 💫 About Me:
+<h2>About me</h2>
 My name is Muhammad Muzammil. I am a dedicated web developer with a strong foundation in modern web technologies, including HTML5, CSS3, JavaScript, Express.js, Tailwind CSS, React, Next.js, and MongoDB.<br><br>I have over one year of hands on experience gained through experimental and practical projects, during which I have successfully completed more than forty(40) web development projects. These projects have allowed me to strengthen my problem solving abilities, improve code quality, and gain real world development exposure.<br><br>I am highly proficient in Visual Studio Code and continuously refine my workflow and productivity using advanced editor features. I am also actively working toward becoming an expert in Antigravity, expanding my technical depth and versatility.<br><br>In addition to web development, I am exploring artificial intelligence and large language models to broaden my skill set and stay aligned with emerging technologies. I am motivated, detail oriented, and committed to continuous learning and professional growth.<br>
 
 
